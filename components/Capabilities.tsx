@@ -7,7 +7,7 @@ const items = [
   ["Node and Python APIs", "Reliable back-ends and integrations with any service."],
   ["Supabase and Postgres", "Databases, logins and file storage done right."],
   ["AI integrations", "Chatbots, document search and smart automations."],
-  ["Mobile-ready design", "Every screen looks sharp from phone to desktop."],
+  ["Mobile apps", "Android and iOS apps, plus designs that look sharp on every screen."],
   ["Hosting and automatic updates", "Vercel, AWS or GCP with automatic deploys."],
 ];
 

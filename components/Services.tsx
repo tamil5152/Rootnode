@@ -14,7 +14,7 @@ function BrowserMock() {
 function FlowMock() {
   return (
     <div aria-hidden className="flex items-center justify-between rounded-xl border border-line bg-ink/80 p-4 text-[10px] text-muted">
-      {["Chat", "Auto", "Book"].map((n, i) => (
+      {["Input", "AI", "Done"].map((n, i) => (
         <div key={n} className="flex items-center gap-2">
           <span className={`grid h-10 w-10 place-items-center rounded-lg border border-line ${i === 1 ? "bg-rose/25 text-white" : "bg-white/5"}`}>{n}</span>
           {i < 2 && <span className="h-px w-5 bg-gradient-to-r from-ember to-rose sm:w-8" />}
@@ -23,26 +23,30 @@ function FlowMock() {
     </div>
   );
 }
-function UptimeMock() {
-  const bars = [6, 8, 7, 9, 8, 10, 9, 10, 10, 9, 10, 10];
+function PhoneMock() {
   return (
-    <div aria-hidden className="rounded-xl border border-line bg-ink/80 p-4">
-      <div className="flex justify-between text-[10px] text-muted"><span>Uptime</span><span className="text-emerald-400">99.98%</span></div>
-      <div className="mt-3 flex h-12 items-end gap-1">{bars.map((b, i) => <span key={i} className="flex-1 rounded-sm bg-sky/60" style={{ height: `${b * 10}%` }} />)}</div>
+    <div aria-hidden className="flex justify-center rounded-xl border border-line bg-ink/80 p-3">
+      <div className="w-24 rounded-2xl border border-line bg-white/5 p-2">
+        <div className="mx-auto mb-2 h-1 w-6 rounded-full bg-white/20" />
+        <div className="h-8 rounded-md bg-gradient-to-br from-sky/50 to-rose/20" />
+        <div className="mt-2 h-1.5 w-3/4 rounded bg-white/15" />
+        <div className="mt-1.5 h-1.5 w-1/2 rounded bg-white/10" />
+        <div className="mt-2 grid grid-cols-3 gap-1">{[0, 1, 2].map((i) => <span key={i} className="h-3 rounded bg-white/10" />)}</div>
+      </div>
     </div>
   );
 }
 
 const services = [
-  { title: "Website and online booking", text: "A fast website that shows up on Google, with booking and enquiry forms.", mock: <BrowserMock /> },
-  { title: "WhatsApp automation", text: "Auto-replies, bookings and reminders, so you never miss a customer.", mock: <FlowMock /> },
-  { title: "Always online", text: "Hosting, backups and monthly updates, handled for you.", mock: <UptimeMock /> },
+  { title: "Websites and web apps", text: "Anything that works on the web: business sites, online stores, booking systems, dashboards and portals.", mock: <BrowserMock /> },
+  { title: "AI automation", text: "Chatbots, WhatsApp auto-replies and AI workflows that take repetitive work off your hands.", mock: <FlowMock /> },
+  { title: "Mobile apps", text: "Android and iOS apps that connect to your website and keep customers coming back.", mock: <PhoneMock /> },
 ];
 
 export default function Services() {
   return (
     <section id="services" className="mx-auto max-w-6xl px-4 py-28">
-      <SectionHeading eyebrow="What I do" title="Three ways I help" accent="your business grow." />
+      <SectionHeading eyebrow="What I do" title="Web, AI and apps," accent="all in one place." />
       <div className="mt-16 grid gap-5 md:grid-cols-3">
         {services.map((s, i) => (
           <Reveal key={s.title} delay={i * 0.1} className="glass flex flex-col rounded-3xl p-6">

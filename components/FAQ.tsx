@@ -4,12 +4,12 @@ import { AnimatePresence, motion } from "framer-motion";
 import SectionHeading from "./SectionHeading";
 
 const faqs = [
-  ["How long does a project take?", "A starter site takes about two weeks. A product build is usually four to eight weeks, depending on scope. You get a timeline in writing before we begin."],
+  ["How long does a project take?", "A website takes about two weeks. Web apps, AI automation and mobile apps usually take four to eight weeks, depending on scope. You get a timeline in writing before we begin."],
   ["How does payment work?", "50% to start, 30% after you see the demo, 20% at go-live."],
-  ["Who owns the website?", "You do. The website and domain are registered in your name."],
+  ["Who owns what you build?", "You do. The code, domain and accounts are all in your name."],
   ["Where are you based?", "I'm based in Hosur, Tamil Nadu, and reply on WhatsApp the same day."],
   ["Can you take over an existing project?", "Yes, after a quick review of what you have."],
-  ["What happens after launch?", "30 days of free fixes, then an optional monthly plan."],
+  ["What happens after launch?", "30 days of free fixes, then optional ongoing support."],
   ["Can it be in Tamil?", "Yes. Tamil, English, or both."],
 ];
 

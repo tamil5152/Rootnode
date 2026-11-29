@@ -8,7 +8,7 @@ import Logo from "./Logo";
 const links = [
   ["Services", "/services"],
   ["Roadmap", "/roadmap"],
-  ["Pricing", "/pricing"],
+  ["Projects", "/projects"],
   ["FAQ", "/faq"],
 ];
 

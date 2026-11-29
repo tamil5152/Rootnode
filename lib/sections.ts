@@ -7,7 +7,6 @@ export const sectionRoutes: Record<string, { id: string; title: string }> = {
   testimonials: { id: "projects", title: "Projects" },
   faq: { id: "faq", title: "FAQ" },
   contact: { id: "contact", title: "Contact" },
-  pricing: { id: "pricing", title: "Pricing" },
 };
 
 export function idForPath(path: string): string | null {
