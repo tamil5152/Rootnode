@@ -8,9 +8,9 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["italic"], variable: "--font-serif" });
 
 // Kept under ~60 characters so Google shows it in full.
-const title = `Websites for Clinics, Schools & Salons in Hosur | ${site.name}`;
+const title = `Websites, AI Automation & Apps in Hosur | ${site.name}`;
 const description =
-  "Rootnode builds websites, WhatsApp booking and Google Business setup for clinics, schools and salons in Hosur, Krishnagiri and Attibele. Live in 10 days.";
+  "Rootnode builds websites, web apps, AI automation and mobile apps for businesses in Hosur and beyond. If it works on the web, we can build it.";
 
 // Google Search Console "HTML tag" code: set it in site.config.ts, or in the
 // GOOGLE_SITE_VERIFICATION environment variable in Vercel (then redeploy).

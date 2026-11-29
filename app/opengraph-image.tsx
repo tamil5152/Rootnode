@@ -3,7 +3,7 @@ import { site } from "@/site.config";
 
 // The preview image shown when the site link is shared on WhatsApp,
 // LinkedIn, Facebook, X, etc. Served at /opengraph-image.
-export const alt = `${site.name}: websites, WhatsApp booking and Google setup in Hosur`;
+export const alt = `${site.name}: websites, AI automation and apps`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -30,10 +30,10 @@ export default function OgImage() {
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
           <div style={{ fontSize: 68, fontWeight: 700, lineHeight: 1.08, maxWidth: 980 }}>
-            Get more patients and bookings, without chasing them.
+            Websites, AI and apps, built for your business.
           </div>
           <div style={{ fontSize: 30, color: "rgba(243,244,247,0.8)" }}>
-            Websites, WhatsApp booking and Google setup for clinics, schools and salons in Hosur.
+            Anything that works on the web: websites, web apps, AI automation and mobile apps.
           </div>
         </div>
       </div>

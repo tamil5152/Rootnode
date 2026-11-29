@@ -16,7 +16,7 @@ const sizes = [
   ["iPad Mini", devices["iPad Mini"]],
   ["Small 320px", { viewport: { width: 320, height: 640 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 }],
 ];
-const routes = ["services", "roadmap", "projects", "pricing", "faq", "contact"];
+const routes = ["services", "roadmap", "projects", "faq", "contact"];
 let fails = 0;
 const check = (ok, msg) => { console.log(`${ok ? "PASS" : "FAIL"}  ${msg}`); if (!ok) fails++; };
 
@@ -42,7 +42,7 @@ for (const [name, dev] of sizes) {
   const vw = dev.viewport.width;
   if (vw < 768) {
     await page.getByRole("button", { name: "Menu" }).click();
-    const links = await page.locator("nav a, header a").filter({ hasText: /Services|Pricing|FAQ|Contact/ }).count();
+    const links = await page.locator("nav a, header a").filter({ hasText: /Services|Projects|FAQ|Contact/ }).count();
     check(links > 0, `${name}: mobile menu opens and shows links`);
   }
   check(errors.length === 0, `${name}: no JavaScript errors ${errors.join(" | ")}`);

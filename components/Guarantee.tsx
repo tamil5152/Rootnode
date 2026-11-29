@@ -3,7 +3,7 @@ import Reveal from "./Reveal";
 const points = [
   ["See it before you pay in full", "You pay 50% to start, and the 30% milestone payment is due only after you've seen your working demo."],
   ["Free fixes for 30 days", "Anything that isn't right after launch is fixed free for 30 days."],
-  ["Cancel anytime", "Cancel the monthly plan anytime with 30 days' notice. The website stays yours."],
+  ["Support on your terms", "Ongoing support is optional. Stop anytime with 30 days' notice, and everything we built stays yours."],
 ];
 
 export default function Guarantee() {

@@ -4,7 +4,7 @@ import Logo from "./Logo";
 
 export default function Footer() {
   const cols: [string, [string, string][]][] = [
-    ["Navigation", [["Services", "/services"], ["Roadmap", "/roadmap"], ["Pricing", "/pricing"], ["FAQ", "/faq"]]],
+    ["Navigation", [["Services", "/services"], ["Roadmap", "/roadmap"], ["Projects", "/projects"], ["FAQ", "/faq"]]],
     ["Contact", [[`WhatsApp ${whatsappDisplay}`, whatsappLink], [site.email, `mailto:${site.email}`], ["Book a call", site.calendarUrl]]],
   ];
   return (
